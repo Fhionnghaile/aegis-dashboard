@@ -1,5 +1,7 @@
 # Aegis Dashboard (TypeScript + React)
 
+[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/Fhionnghaile/aegis-dashboard/badge)](https://securityscorecards.dev/viewer/?uri=github.com/Fhionnghaile/aegis-dashboard)
+
 <!-- at-a-glance -->
 > **A live SOC dashboard that shows detections as they land.**  
 > **Result:** TypeScript with a strict typecheck + production build that passes clean (`tsc --noEmit && vite build`).  
